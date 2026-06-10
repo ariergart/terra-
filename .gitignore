@@ -1,0 +1,37 @@
+# === Unity ===
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Package Manager
+[Pp]ackages/packages-lock.json
+[Pp]ackageCache/
+
+# === Large / unnecessary files ===
+Assets/_Recovery/
+
+# OS
+.DS_Store
+Thumbs.db

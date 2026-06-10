@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e51565e8d361d34596fca8c35a4bc98, type: 3}
+  m_Name: StartAxe Item Data
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: 3
+  itemName: StartAxe
+  icon: {fileID: -3795784253592916612, guid: 420ecddad6e5d6142b7690113f24fde5, type: 3}
+  maxStack: 1
+  itemActionPrefab: {fileID: 5869981743089678364, guid: 82ce4745730aeb24383976a78bff68ad, type: 3}
+  itemSettings: {fileID: 11400000, guid: 5ee8db30966178347bcd25ed94d83f93, type: 2}

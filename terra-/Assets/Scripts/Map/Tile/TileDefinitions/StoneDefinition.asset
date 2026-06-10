@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 486eb7b939d7add42a6402a38b25d093, type: 3}
+  m_Name: StoneDefinition
+  m_EditorClassIdentifier: Assembly-CSharp::TileDefinition
+  tileName: Stone
+  fillPercentage: 0.876
+  minDepth: 12
+  maxDepth: 150
+  isVein: 0
+  veinSize: 5
+  veinRarity: 0.15
+  hardness: 4
+  isSolid: 1
+  canBeMined: 1
+  lightLevel: 0
+  dropItem: {fileID: 11400000, guid: 74bccc95b47543948b1bbbb41f528b1a, type: 2}
+  dropAmount: 1
+  dropChance: 1
+  variants:
+  - {fileID: 11400000, guid: 271b9c393d045e04f8313d27e90748c8, type: 2}
+  - {fileID: 11400000, guid: 79700924f92e07a41ae4afd0ec7cbde6, type: 2}
+  - {fileID: 11400000, guid: 6a416d025d591cd488e418fc5dc3aac0, type: 2}
+  - {fileID: 11400000, guid: a4b4e37d28a0ed2468145a8b658f7b3f, type: 2}
+  - {fileID: 11400000, guid: 4a6e2dda2029901469c610b2a85367c5, type: 2}
+  - {fileID: 11400000, guid: 8c95af91004efca40af17dc0ca52949c, type: 2}
+  - {fileID: 11400000, guid: 3c99c2af64d3c7644938596184d41742, type: 2}
+  - {fileID: 11400000, guid: 3c99c2af64d3c7644938596184d41742, type: 2}

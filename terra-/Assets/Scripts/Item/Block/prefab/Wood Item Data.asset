@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e51565e8d361d34596fca8c35a4bc98, type: 3}
+  m_Name: Wood Item Data
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: 4
+  itemName: Wood
+  icon: {fileID: -848756599, guid: 7962e6389ea00604dad7dbc4619da818, type: 3}
+  maxStack: 99
+  itemActionPrefab: {fileID: 6580734926972639592, guid: 3e5723b05910cbf4ebe9b127340ea709, type: 3}
+  itemSettings: {fileID: 11400000, guid: 0836fa26171eb9b449d727e44c0c8cf0, type: 2}

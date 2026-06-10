@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: eb2c0a755fcb5f64d8acf9033588d42d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - treePrefab: {fileID: 1652240476078746999, guid: 2c0215d80e126a54cbd5ff59e0595b16, type: 3}
+  - treeDefinition: {fileID: 11400000, guid: 34e19580b7636ec4b88045e31ac8d5ba, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
